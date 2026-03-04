@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>كافي الفيروز - AL Fairouz Cafe</title>
+
+    <link rel="icon" sizes="32x32" href="images/logo.png">
+    <link rel="icon" sizes="192x192" href="images/logo.png">
+    <link rel="apple-touch-icon" href="images/logo.png">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/logo.png" alt="شعار كافي الفيروز" class="logo">
+            <h1>كافي الفيروز<br><span>AL Fairouz Cafe</span></h1>
+        </div>
+
+        <!-- ✅ رقم الطاولة يظهر هنا -->
+        <div id="tableBadge" class="table-badge"></div>
+
+        <div class="search" role="search">
+            <input id="q" type="search" placeholder="ابحث عن صنف… (مثال: لوتس، كريب، موهيتو)" />
+        </div>
+
+        <div class="chips-wrapper">
+            <div id="chips"></div>
+        </div>
+
+        <button id="cartBtn" class="cart-btn" type="button">
+            🧺 اطلب الآن
+            <span id="cartCount" class="cart-count">0</span>
+        </button>
+    </header>
+
+    <main>
+        <div class="wrap">
+            <div id="menu" class="grid"></div>
+
+            <div class="note">
+                <h3>ملاحظة</h3>
+                <p>يوجد لدينا عرض لجميع مباريات كرة القدم وعرض مسلسلات رمضان.</p>
+                <p>يوجد لدينا حجوزات مساحات عمل.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        © <span id="y"></span> AL Fairouz Cafe
+    </footer>
+
+    <!-- CART DRAWER -->
+    <div id="cartDrawer" class="cart-drawer" aria-hidden="true">
+        <div class="cart-panel">
+            <div class="cart-header">
+                <div class="cart-title">سلة الطلب</div>
+                <button id="closeCart" class="icon-btn" type="button">✕</button>
+            </div>
+
+            <div id="cartItems" class="cart-items"></div>
+
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>المجموع</span>
+                    <strong id="cartTotal">0</strong>
+                </div>
+
+                <input id="custName" class="cart-input" placeholder="اسمك (اختياري)" />
+                <input id="custPhone" class="cart-input" placeholder="رقمك (اختياري)" />
+                <textarea id="custNote" class="cart-input" rows="2" placeholder="ملاحظة (مثال: سكر أقل)"></textarea>
+
+                <div class="cart-actions">
+                    <button id="clearCart" class="btn ghost" type="button">تفريغ</button>
+                    <button id="sendWhatsApp" class="btn primary" type="button">إرسال واتساب</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
